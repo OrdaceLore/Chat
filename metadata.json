@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Chat",
+  "description": "A real-time messaging application allowing users to connect via UID. Features local simulated networking for tab-to-tab communication and Gemini-powered AI smart replies.",
+  "requestFramePermissions": []
+}
